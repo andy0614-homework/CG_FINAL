@@ -1,0 +1,70 @@
+<!-- source: https://m3.material.io/components/checkbox/specs -->
+
+Checkbox
+Checkboxes let users select one or more items from a list, or turn an item on or off
+Resources
+flutter
+Overview
+Specs
+Guidelines
+Accessibility
+On this page
+Tokens & specs
+Checkbox
+Color
+States
+Measurements
+Tokens & specs
+
+Browse the component elements, attributes, tokens, and their values.
+
+Checkbox
+Container
+Icon
+Color
+
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+
+Checkbox
+State-layer
+Icon
+
+Adjacent text label color
+
+Use the color role on surface for adjacent text labels. This remains the same even if interacting with the label or component.
+
+The text color remains the same regardless if the checkbox is selected or not
+
+States
+
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+Measurements
+Attribute	Value
+
+Container size
+
+18dp
+
+Container corner shape
+
+2dp
+
+Icon size
+
+18dp
+
+Icon alignment
+
+Center-aligned
+
+Target size
+
+48dp
+
+State-layer size	40dp

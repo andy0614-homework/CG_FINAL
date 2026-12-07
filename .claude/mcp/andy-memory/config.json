@@ -1,0 +1,7 @@
+{
+  "command": "cmd",
+  "args": ["/c", "npx", "-y", "@modelcontextprotocol/server-memory"],
+  "env": {
+    "MEMORY_FILE_PATH": "${USERPROFILE}/.claude/andy-memory.jsonl"
+  }
+}

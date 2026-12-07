@@ -1,0 +1,1 @@
+Sarasa Mono TC Bold (Sarasa Gothic 1.0.42, https://github.com/be5invis/Sarasa-Gothic), SIL Open Font License 1.1. Loaded by the program for itself only (AddFontResourceEx, FR_PRIVATE): nothing to install.

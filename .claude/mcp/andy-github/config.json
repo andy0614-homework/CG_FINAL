@@ -1,0 +1,4 @@
+{
+  "command": "node",
+  "args": [".claude/mcp/andy-github/server.js"]
+}

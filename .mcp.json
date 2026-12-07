@@ -1,0 +1,46 @@
+{
+  "mcpServers": {
+    "andy-context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "andy-filesystem": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "."
+      ]
+    },
+    "andy-github": {
+      "command": "node",
+      "args": [
+        ".claude/mcp/andy-github/server.js"
+      ]
+    },
+    "andy-memory": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "env": {
+        "MEMORY_FILE_PATH": "${USERPROFILE}/.claude/andy-memory.jsonl"
+      }
+    },
+    "andy-playwright": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@playwright/mcp@latest",
+        "--output-dir=.claude/temp/playwright-mcp"
+      ]
+    }
+  }
+}
